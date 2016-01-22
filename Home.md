@@ -35,5 +35,23 @@ We define the configurations of websites by using the openfiledescription. Such 
 - Importing into Eclipse
 In the following steps, it is described how to run the harvester in Eclipse.
 
-Step 1
-![]([[https://github.com/mohkhe/HarvestED/wikiimages/step1.png]])
+### Step 1
+![](https://github.com/mohkhe/HarvestED/blob/master/wikiimages/step1.png)
+
+### Step 2
+![](https://github.com/mohkhe/HarvestED/blob/master/wikiimages/step2.png)
+
+### Step 3
+If (git) is not available to select, follow the following steps:
+1- Start Eclipse and open preferences.
+2- Find the Maven group and expand it.
+3- Select the "Discovery" item and click "Open Catalog".
+4- A dialog will pop up with all the goodies. The connectors are at the bottom.
+![](https://github.com/mohkhe/HarvestED/blob/master/wikiimages/step3.png)
+
+### Step 4
+run: maven install
+![](https://github.com/mohkhe/HarvestED/blob/master/wikiimages/step4.png)
+
+### Step 5
+![](https://github.com/mohkhe/HarvestED/blob/master/wikiimages/step5.png)
