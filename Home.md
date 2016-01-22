@@ -13,6 +13,7 @@ To get the additional information on the detailed pages and products (e.g. jobs 
 Additional Information
 * The URL of the website
 * Comments and description
+
 ## Configuration File
 We define the configurations of websites by using the openfiledescription. Such these files could be created for each of the websites and saved in the "websources/DT01/" folder.
 
