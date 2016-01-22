@@ -36,4 +36,4 @@ We define the configurations of websites by using the openfiledescription. Such 
 In the following steps, it is described how to run the harvester in Eclipse.
 
 Step 1
-![](HarvestED/wikiimages/step1.png)
+![]([[https://github.com/mohkhe/HarvestED/wikiimages/step1.png]])
