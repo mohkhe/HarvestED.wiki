@@ -24,13 +24,12 @@ We define the configurations of websites by using the openfiledescription. Such 
 </OpenSearchDescription>
 
 ## Database of Websites Configurations
-postgreSql Server:  		teehuis.ewi.utwente.nl
-Username:			"contact us!"
-Password:			"contact us!"
-Database: 			"contact us!"
-port:				5432
-URL in java: 			jdbc:postgresql://teehuis.ewi.utwente.nl/
-
+* 1. postgreSql Server:  		teehuis.ewi.utwente.nl 
+* 1. Username:			"contact us!"
+* 1. Password:			"contact us!"
+* 1. Database: 			"contact us!"
+* 1. port:				5432
+* 1. URL in java: 			jdbc:postgresql://teehuis.ewi.utwente.nl/
 
 # Run Harvester
 This is the tutorial to have the program in eclipse. In the following steps, it is described how to run the harvester. 
