@@ -31,8 +31,9 @@ We define the configurations of websites by using the openfiledescription. Such 
 * 1. port:				5432
 * 1. URL in java: 			jdbc:postgresql://teehuis.ewi.utwente.nl/
 
-# Run Harvester
-This is the tutorial to have the program in eclipse. In the following steps, it is described how to run the harvester. 
+# Run the Harvester
+- Importing into Eclipse
+In the following steps, it is described how to run the harvester in Eclipse.
 
 Step 1
-
+![](HarvestED/wikiimages/step1.png)
