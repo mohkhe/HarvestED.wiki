@@ -1,6 +1,6 @@
-# How to Run our Browser-Based Harvester 
+# How to run our browser-based harvester 
 ## Websites Configurations
-In this section, it is described how to make a confoguration file for a website to be harvested by HarvestED. Also, the information necessary to have from a website to be able to harvest it. 
+In this section, it is described how to make a configuration file for a website to be harvested by HarvestED. Also, the information necessary to have from a website to be able to harvest it. 
 ##Inforamtion
 To crawl a website by our harvester, the following details should be provided. This information is compulsory to be provided. Otherwise, it can make to failure or unwilling results in the crawling process. 
 * The template of the website. In this template, the address of the 
@@ -15,7 +15,7 @@ Additional Information
 * Comments and description
 
 ## Configuration File
-We define the configurations of websites by using the openfiledescription. Such these files could be created for each of the websites and saved in the "websources/DT01/" folder.
+We define the configurations of websites by using the _openfiledescription_. Such these files could be created for each of the websites and saved in the "websources/DT01/" folder.
 
 <OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:snipdex="http://www.snipdex.org/snipdex-opensearch/1.0/">
    <ShortName>4Shared</ShortName>
