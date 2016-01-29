@@ -17,11 +17,11 @@ Additional Information
 ## Configuration File
 We define the configurations of websites by using the _openfiledescription_. Such these files could be created for each of the websites and saved in the "websources/DT01/" folder.
 
-<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:snipdex="http://www.snipdex.org/snipdex-opensearch/1.0/">
+"<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/" xmlns:snipdex="http://www.snipdex.org/snipdex-opensearch/1.0/">
    <ShortName>4Shared</ShortName>
    <Description>Free File Sharing</Description>
    <Url type="text/html" template="http://search.4shared.com/q/1/{searchTerms}" snipdex:item_path="//td/table//tr/td[.//h1/a]"/>
-</OpenSearchDescription>
+</OpenSearchDescription>"
 
 ## Database of Websites Configurations
 * postgreSql Server:  		teehuis.ewi.utwente.nl 
